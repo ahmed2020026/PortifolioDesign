@@ -19,7 +19,7 @@ export const useSend = async ({ user_name, user_email, message }: Data): Promise
 
     try {
         await emailjs.send(
-            'service_6g24gt3',
+            'service_q9gyahh',
             'template_imn9jer',
             emailData,
             'WNVR_tWPumhREht6F'
