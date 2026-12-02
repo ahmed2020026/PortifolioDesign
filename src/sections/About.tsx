@@ -42,7 +42,7 @@ export const About = () => {
                         size="default"
                         onClick={() => {
                             const link = document.createElement("a");
-                            link.href = "https://raw.githubusercontent.com/ahmed2020026/MY_CV/main/Ahmed_Samir_FrontEnd_CV.pdf";
+                            link.href = "https://drive.google.com/file/d/1UTE-AyH1f9Ml-ncPsyW_aZANkxRp3Hax/view?usp=drivesdk";
                             link.download = "Ahmed_Samir_FrontEnd_CV.pdf";
                             link.click();
                         }}
@@ -55,7 +55,7 @@ export const About = () => {
                         size="default"
                         onClick={() =>
                             window.open(
-                                "https://github.com/ahmed2020026/MY_CV/blob/main/Ahmed_Samir_FrontEnd_CV.pdf",
+                                "https://drive.google.com/file/d/1UTE-AyH1f9Ml-ncPsyW_aZANkxRp3Hax/view?usp=drivesdk",
                                 "_blank"
                             )
                         }
