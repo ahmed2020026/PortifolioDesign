@@ -43,7 +43,7 @@ export const About = () => {
                         onClick={() => {
                             const link = document.createElement("a");
                             link.href = "https://drive.google.com/file/d/1UTE-AyH1f9Ml-ncPsyW_aZANkxRp3Hax/view?usp=drivesdk";
-                            link.download = "Ahmed_Samir_FrontEnd_CV.pdf";
+                            link.download = "Ahmed_Samir_Mustafa_CV_final.pdf";
                             link.click();
                         }}
                         aria-label="Download Ahmed Samir CV in PDF format"
