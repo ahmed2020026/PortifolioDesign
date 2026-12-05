@@ -45,7 +45,7 @@ export const Navbar = ({ setThemes }: { setThemes: () => void }) => {
         rounded-md
         bg-white
         dark:bg-gray-950
-        transition-transform
+        transition-all
         duration-400
         ${
             open
