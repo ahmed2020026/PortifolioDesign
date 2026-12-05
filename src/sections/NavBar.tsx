@@ -46,7 +46,7 @@ export const Navbar = ({ setThemes }: { setThemes: () => void }) => {
         bg-white
         dark:bg-gray-950
         transition-all
-        duration-400
+        duration-200
         ${
             open
                 ? "opacity-100 translate-y-0"
