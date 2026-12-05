@@ -1,5 +1,8 @@
 @import "tailwindcss";
 @import "tw-animate-css";
+*{
+  transition: 400ms;
+}
 
 @custom-variant dark (&:is(.dark *));
 
