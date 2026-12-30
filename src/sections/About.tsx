@@ -42,7 +42,7 @@ export const About = () => {
                         size="default"
                         onClick={() => {
                             const link = document.createElement("a");
-                            link.href = "/public/Ahmed_Samir_Mustafa_CV.pdf";
+                            link.href = "/Ahmed_Samir_Mustafa_CV.pdf";
                             link.download = "Ahmed_Samir_Mustafa_CV.pdf";
                             link.click();
                         }}
